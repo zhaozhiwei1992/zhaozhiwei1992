@@ -1,24 +1,26 @@
-<!--
-### Hi there 👋
-**zhaozhiwei1992/zhaozhiwei1992** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### zhaozhiwei1992 · 无限技术
 
-Here are some ideas to get you started:
+> 你是否有真实场景问题，我来判断该用什么技术，并把它做成能跑、能验证、能交付的东西。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-### Hi, I'm zhaozhiwei1992 👋
+**在做的事**
+- 企业文档 → 可检索知识库
+- 模型微调训练
+- Excel / 报表 → 合并、校验、出表、通知全自动，附异常清单
+- 存量 OA / ERP → 接入AI
 
-- 🔭 I’m now working for HQ.
-- 🌱 I'm a full-stack engineer. 
-- 💬 Be free to ask me about anything [here](https://github.com/zhaozhiwei1992/zhaozhiwei1992/issues).
-<img align="right" height="280" src="https://pic2.zhimg.com/v2-28020003d4a493c78d8202ba6c35f179_b.webp">
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=zhaozhiwei1992&show_icons=true&hide_border=true">
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zhaozhiwei1992&hide_border=true">
-</div>
+**交付形态**：脚本 / CLI / Docker / 本地部署 / 在线试用
+
+**可以直接点的**
+- [在线工具：JSON / 正则 / Nginx / Markdown（纯前端、零上传）](https://19921514.xyz/tools)
+- [实验与技术笔记](https://blog.19921514.xyz)
+- [Pi 编码助手扩展：动手前先只读探索](https://github.com/zhaozhiwei1992/codet-pi-plan)
+
+**联系**：[19921514.xyz/contact](https://19921514.xyz/contact) · zhaozhiweishanxi@gmail.com
+
+**技术栈**：Python · FastAPI · Qdrant · BGE-M3 · RAG · Agent / MCP · n8n / Dify · LLaMA-Factory · Docker ／ Java · Spring Boot等
+
+---
+
+<img height="150" src="./profile/stats.svg" alt="GitHub stats" /> <img height="150" src="./profile/top-langs.svg" alt="Top languages" />
+
+<img height="150" src="./profile/pin-codet-pi-plan.svg" alt="codet-pi-plan" />
