@@ -2,7 +2,7 @@ name: Update README cards
 
 on:
   schedule:
-    - cron: "0 3 * * *" # 每天 UTC 03:00 = 北京时间 11:00
+    - cron: "0 19 * * *" # 每天 UTC 19:00 = 北京时间次日 03:00
   workflow_dispatch:
 
 permissions:
